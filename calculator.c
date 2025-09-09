@@ -8,6 +8,10 @@ float subtraction(float a, float b) {
     return a - b;
 }
 
+float multiplication(float a, float b) {
+    return a * b;
+}
+
 int main() {
     float a, b;
     printf("Enter the first number:");
@@ -15,7 +19,7 @@ int main() {
     printf("Enter the second number:");
     scanf("%f", &b);
 
-    float num = subtraction(a,b);
+    float num = multiplication(a,b);
 
     printf("Result: %f", num);
     return 0;
