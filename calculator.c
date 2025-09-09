@@ -12,6 +12,10 @@ float multiplication(float a, float b) {
     return a * b;
 }
 
+float division(float a, float b) {
+    return a / b;
+}
+
 int main() {
     float a, b;
     printf("Enter the first number:");
@@ -19,7 +23,7 @@ int main() {
     printf("Enter the second number:");
     scanf("%f", &b);
 
-    float num = multiplication(a,b);
+    float num = division(a,b);
 
     printf("Result: %f", num);
     return 0;
